@@ -1,0 +1,54 @@
+<svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" fill="#f8f9fa"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="500" height="60" fill="#007bff"/>
+  <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" fill="white" font-weight="bold">E-Commerce Dashboard</text>
+  
+  <!-- Navigation -->
+  <rect x="20" y="15" width="30" height="30" fill="white" opacity="0.8" rx="3"/>
+  <rect x="460" y="20" width="20" height="20" fill="white" opacity="0.8" rx="10"/>
+  
+  <!-- Stats Cards -->
+  <rect x="30" y="80" width="100" height="60" fill="white" stroke="#e9ecef" rx="5"/>
+  <text x="50" y="100" font-family="Arial, sans-serif" font-size="10" fill="#6c757d">Total Sales</text>
+  <text x="50" y="120" font-family="Arial, sans-serif" font-size="16" fill="#212529" font-weight="bold">$24,569</text>
+  
+  <rect x="150" y="80" width="100" height="60" fill="white" stroke="#e9ecef" rx="5"/>
+  <text x="170" y="100" font-family="Arial, sans-serif" font-size="10" fill="#6c757d">Orders</text>
+  <text x="170" y="120" font-family="Arial, sans-serif" font-size="16" fill="#212529" font-weight="bold">1,247</text>
+  
+  <rect x="270" y="80" width="100" height="60" fill="white" stroke="#e9ecef" rx="5"/>
+  <text x="290" y="100" font-family="Arial, sans-serif" font-size="10" fill="#6c757d">Revenue</text>
+  <text x="290" y="120" font-family="Arial, sans-serif" font-size="16" fill="#212529" font-weight="bold">+12.5%</text>
+  
+  <!-- Chart Area -->
+  <rect x="30" y="160" width="340" height="120" fill="white" stroke="#e9ecef" rx="5"/>
+  <text x="40" y="180" font-family="Arial, sans-serif" font-size="12" fill="#212529" font-weight="bold">Sales Chart</text>
+  
+  <!-- Simple Line Chart -->
+  <polyline points="50,250 80,230 110,240 140,220 170,210 200,225 230,200 260,190 290,205 320,185 350,195" 
+            fill="none" stroke="#007bff" stroke-width="2"/>
+  
+  <!-- Recent Orders -->
+  <rect x="390" y="80" width="80" height="200" fill="white" stroke="#e9ecef" rx="5"/>
+  <text x="400" y="100" font-family="Arial, sans-serif" font-size="10" fill="#212529" font-weight="bold">Recent Orders</text>
+  
+  <!-- Order Items -->
+  <circle cx="405" cy="120" r="4" fill="#28a745"/>
+  <text x="415" y="125" font-family="Arial, sans-serif" font-size="8" fill="#6c757d">Order #1234</text>
+  
+  <circle cx="405" cy="140" r="4" fill="#ffc107"/>
+  <text x="415" y="145" font-family="Arial, sans-serif" font-size="8" fill="#6c757d">Order #1235</text>
+  
+  <circle cx="405" cy="160" r="4" fill="#dc3545"/>
+  <text x="415" y="165" font-family="Arial, sans-serif" font-size="8" fill="#6c757d">Order #1236</text>
+  
+  <!-- Shopping Cart Icon -->
+  <g transform="translate(400, 200)">
+    <rect x="0" y="10" width="20" height="15" fill="none" stroke="#007bff" stroke-width="1.5" rx="2"/>
+    <path d="M0 5 L5 5 L7 0 L20 0" fill="none" stroke="#007bff" stroke-width="1.5"/>
+    <circle cx="7" cy="28" r="2" fill="#007bff"/>
+    <circle cx="17" cy="28" r="2" fill="#007bff"/>
+  </g>
+</svg>

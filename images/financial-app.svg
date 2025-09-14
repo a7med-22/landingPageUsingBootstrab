@@ -1,0 +1,60 @@
+<svg width="500" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" fill="#f8f9fa"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="500" height="60" fill="#17a2b8"/>
+  <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" fill="white" font-weight="bold">Financial Dashboard</text>
+  
+  <!-- Dollar Sign Icon -->
+  <circle cx="465" cy="30" r="15" fill="white" opacity="0.9"/>
+  <text x="458" y="37" font-family="Arial, sans-serif" font-size="18" fill="#17a2b8" font-weight="bold">$</text>
+  
+  <!-- Balance Card -->
+  <rect x="30" y="80" width="130" height="70" fill="white" stroke="#dee2e6" stroke-width="1" rx="8"/>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="11" fill="#6c757d">Total Balance</text>
+  <text x="40" y="125" font-family="Arial, sans-serif" font-size="20" fill="#28a745" font-weight="bold">$125,450</text>
+  <text x="40" y="140" font-family="Arial, sans-serif" font-size="9" fill="#28a745">+12.5%</text>
+  
+  <!-- Income Card -->
+  <rect x="180" y="80" width="130" height="70" fill="white" stroke="#dee2e6" stroke-width="1" rx="8"/>
+  <text x="190" y="100" font-family="Arial, sans-serif" font-size="11" fill="#6c757d">Monthly Income</text>
+  <text x="190" y="125" font-family="Arial, sans-serif" font-size="20" fill="#007bff" font-weight="bold">$8,750</text>
+  <text x="190" y="140" font-family="Arial, sans-serif" font-size="9" fill="#6c757d">This month</text>
+  
+  <!-- Expenses Card -->
+  <rect x="330" y="80" width="130" height="70" fill="white" stroke="#dee2e6" stroke-width="1" rx="8"/>
+  <text x="340" y="100" font-family="Arial, sans-serif" font-size="11" fill="#6c757d">Expenses</text>
+  <text x="340" y="125" font-family="Arial, sans-serif" font-size="20" fill="#dc3545" font-weight="bold">$3,420</text>
+  <text x="340" y="140" font-family="Arial, sans-serif" font-size="9" fill="#dc3545">-8.2%</text>
+  
+  <!-- Chart Area -->
+  <rect x="30" y="170" width="280" height="110" fill="white" stroke="#dee2e6" stroke-width="1" rx="8"/>
+  <text x="40" y="190" font-family="Arial, sans-serif" font-size="12" fill="#212529" font-weight="bold">Portfolio Growth</text>
+  
+  <!-- Simple Line Chart -->
+  <polyline points="50,250 70,240 90,235 110,225 130,230 150,220 170,215 190,210 210,205 230,200 250,195 270,190 290,185" 
+            fill="none" stroke="#28a745" stroke-width="3"/>
+  
+  <!-- Chart Grid Lines -->
+  <line x1="50" y1="200" x2="290" y2="200" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="50" y1="220" x2="290" y2="220" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="50" y1="240" x2="290" y2="240" stroke="#e9ecef" stroke-width="1"/>
+  <line x1="50" y1="260" x2="290" y2="260" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Transactions List -->
+  <rect x="330" y="170" width="130" height="110" fill="white" stroke="#dee2e6" stroke-width="1" rx="8"/>
+  <text x="340" y="190" font-family="Arial, sans-serif" font-size="12" fill="#212529" font-weight="bold">Recent</text>
+  
+  <!-- Transaction Items -->
+  <circle cx="345" cy="210" r="3" fill="#28a745"/>
+  <text x="355" y="215" font-family="Arial, sans-serif" font-size="9" fill="#212529">Income +$2,500</text>
+  
+  <circle cx="345" cy="230" r="3" fill="#dc3545"/>
+  <text x="355" y="235" font-family="Arial, sans-serif" font-size="9" fill="#212529">Rent -$1,200</text>
+  
+  <circle cx="345" cy="250" r="3" fill="#dc3545"/>
+  <text x="355" y="255" font-family="Arial, sans-serif" font-size="9" fill="#212529">Food -$450</text>
+  
+  <circle cx="345" cy="270" r="3" fill="#28a745"/>
+  <text x="355" y="275" font-family="Arial, sans-serif" font-size="9" fill="#212529">Dividend +$180</text>
+</svg>

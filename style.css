@@ -1,0 +1,361 @@
+/* Custom CSS for WebCraft Solutions Landing Page */
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --info-color: #17a2b8;
+    --purple-color: #6f42c1;
+    --dark-color: #343a40;
+    --light-color: #f8f9fa;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Custom text color for purple */
+.text-purple {
+    color: var(--purple-color) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.floating-icons {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.floating-icons i {
+    position: absolute;
+    font-size: 2rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating-icons i:nth-child(1) {
+    top: 20%;
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.floating-icons i:nth-child(2) {
+    top: 60%;
+    right: 20%;
+    animation-delay: 1s;
+}
+
+.floating-icons i:nth-child(3) {
+    bottom: 20%;
+    left: 30%;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Navigation */
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Service Icons */
+.service-icon i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Cards */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Portfolio Items */
+.portfolio-item .card {
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.portfolio-item:hover .card {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-image {
+    border-radius: 10px 10px 0 0;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.portfolio-item:hover .portfolio-image {
+    filter: brightness(1.1);
+}
+
+/* Remove the complex overlay effect */
+.portfolio-image::before {
+    display: none;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 25px;
+    padding: 0.75rem 2rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-lg {
+    padding: 1rem 2.5rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.btn-outline-light:hover {
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary:hover {
+    transform: translateY(-2px);
+}
+
+/* Contact Form */
+.contact-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-control {
+    border-radius: 10px !important;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e9ecef !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateZ(0);
+}
+
+.form-control:focus,
+.form-control:focus-visible,
+.form-control:active {
+    border: 2px solid var(--primary-color) !important;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1) !important;
+    outline: 0 !important;
+    background-color: white !important;
+    transform: translateY(-1px);
+}
+
+/* Make sure textarea follows the same rules */
+textarea.form-control:focus,
+input.form-control:focus {
+    border: 2px solid var(--primary-color) !important;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1) !important;
+    outline: 0 !important;
+    transform: translateY(-1px);
+}
+
+/* Add hover effect for better interaction */
+.form-control:hover:not(:focus) {
+    border-color: #c6d0f5 !important;
+    transform: translateY(-0.5px);
+}
+
+/* Contact Items */
+.contact-item {
+    padding: 1.5rem;
+}
+
+.contact-item i {
+    margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a !important;
+}
+
+.social-links a {
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Section Spacing */
+section {
+    padding: 80px 0;
+}
+
+/* Tech Stack Badges */
+.tech-stack .badge {
+    margin: 0.25rem;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .floating-icons {
+        display: none;
+    }
+
+    .contact-form {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .display-5 {
+        font-size: 2rem;
+    }
+}
+
+/* Scroll Animation */
+@media (prefers-reduced-motion: no-preference) {
+
+    .card,
+    .contact-item {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .card:nth-child(2) {
+        animation-delay: 0.1s;
+    }
+
+    .card:nth-child(3) {
+        animation-delay: 0.2s;
+    }
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Additional spacing and styling */
+.min-vh-100 {
+    min-height: 100vh;
+}
+
+.display-1 {
+    font-size: 6rem;
+}
+
+.lead {
+    font-size: 1.125rem;
+    font-weight: 300;
+}
+
+/* Input group styling */
+.input-group .btn {
+    border-radius: 0 25px 25px 0;
+}
+
+.input-group .form-control {
+    border-radius: 25px 0 0 25px;
+}
+
+/* List styling */
+.list-unstyled li {
+    margin-bottom: 0.5rem;
+}
+
+.list-unstyled a:hover {
+    color: var(--primary-color) !important;
+}

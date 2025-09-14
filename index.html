@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neymop - Professional Web Development</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">
+          <i class="bi bi-code-slash me-2"></i>Neymop
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-6">
+            <h1 class="display-4 fw-bold text-white mb-4">
+              Real-World Web Development Solutions
+            </h1>
+            <p class="lead text-white-50 mb-4">
+              We create powerful, scalable, and user-friendly web applications
+              that drive real business results. From concept to deployment, we
+              deliver solutions that work.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#contact" class="btn btn-primary btn-lg">Get Started</a>
+              <a href="#portfolio" class="btn btn-outline-light btn-lg"
+                >View Our Work</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image text-center">
+              <i class="bi bi-laptop display-1 text-primary"></i>
+              <div class="floating-icons">
+                <i class="bi bi-braces text-warning"></i>
+                <i class="bi bi-database text-success"></i>
+                <i class="bi bi-cloud text-info"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto text-center mb-5">
+            <h2 class="display-5 fw-bold">Our Services</h2>
+            <p class="lead text-muted">
+              Comprehensive web development services tailored to your business
+              needs
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mb-3">
+                  <i class="bi bi-globe2 text-primary"></i>
+                </div>
+                <h5 class="card-title">Custom Web Applications</h5>
+                <p class="card-text text-muted">
+                  Tailored web applications built with modern technologies to
+                  meet your specific business requirements.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mb-3">
+                  <i class="bi bi-phone text-success"></i>
+                </div>
+                <h5 class="card-title">Responsive Design</h5>
+                <p class="card-text text-muted">
+                  Mobile-first responsive designs that look and work perfectly
+                  on all devices and screen sizes.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mb-3">
+                  <i class="bi bi-speedometer2 text-warning"></i>
+                </div>
+                <h5 class="card-title">Performance Optimization</h5>
+                <p class="card-text text-muted">
+                  Lightning-fast websites optimized for speed, SEO, and user
+                  experience.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mb-3">
+                  <i class="bi bi-shield-check text-danger"></i>
+                </div>
+                <h5 class="card-title">Security & Maintenance</h5>
+                <p class="card-text text-muted">
+                  Robust security implementations and ongoing maintenance to
+                  keep your site secure and updated.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mb-3">
+                  <i class="bi bi-cloud-upload text-info"></i>
+                </div>
+                <h5 class="card-title">Cloud Solutions</h5>
+                <p class="card-text text-muted">
+                  Scalable cloud-based solutions with reliable hosting and
+                  deployment strategies.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mb-3">
+                  <i class="bi bi-headset text-purple"></i>
+                </div>
+                <h5 class="card-title">24/7 Support</h5>
+                <p class="card-text text-muted">
+                  Round-the-clock technical support to ensure your website runs
+                  smoothly at all times.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto text-center mb-5">
+            <h2 class="display-5 fw-bold">Our Portfolio</h2>
+            <p class="lead text-muted">
+              Take a look at some of our recent projects and success stories
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="portfolio-item">
+              <div class="card shadow-sm border-0">
+                <img
+                  src="images/ecommerce-dashboard.svg"
+                  class="card-img-top portfolio-image"
+                  alt="E-Commerce Platform Dashboard"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">E-Commerce Platform</h5>
+                  <p class="card-text text-muted">
+                    Modern e-commerce solution with payment integration and
+                    inventory management.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <small class="text-muted">React, Node.js, MongoDB</small>
+                    <a href="#" class="btn btn-sm btn-outline-primary"
+                      >View Project</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="portfolio-item">
+              <div class="card shadow-sm border-0">
+                <img
+                  src="images/healthcare-dashboard.svg"
+                  class="card-img-top portfolio-image"
+                  alt="Healthcare Dashboard Analytics"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Healthcare Dashboard</h5>
+                  <p class="card-text text-muted">
+                    Comprehensive healthcare management system with real-time
+                    analytics.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <small class="text-muted">Vue.js, Laravel, MySQL</small>
+                    <a href="#" class="btn btn-sm btn-outline-primary"
+                      >View Project</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="portfolio-item">
+              <div class="card shadow-sm border-0">
+                <img
+                  src="images/financial-app.svg"
+                  class="card-img-top portfolio-image"
+                  alt="Financial Application Interface"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Financial App</h5>
+                  <p class="card-text text-muted">
+                    Secure financial application with advanced reporting and
+                    analytics features.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <small class="text-muted">Angular, .NET, PostgreSQL</small>
+                    <a href="#" class="btn btn-sm btn-outline-primary"
+                      >View Project</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-dark text-white">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold mb-4">About Neymop</h2>
+            <p class="lead mb-4">
+              We are a team of passionate developers and designers committed to
+              delivering exceptional web solutions that make a real impact on
+              your business.
+            </p>
+            <p class="mb-4">
+              With over 5 years of experience in the industry, we've helped
+              businesses of all sizes achieve their digital goals through
+              innovative web development, strategic planning, and ongoing
+              support.
+            </p>
+            <div class="row text-center">
+              <div class="col-4">
+                <h3 class="fw-bold text-primary">150+</h3>
+                <p class="small">Projects Completed</p>
+              </div>
+              <div class="col-4">
+                <h3 class="fw-bold text-primary">98%</h3>
+                <p class="small">Client Satisfaction</p>
+              </div>
+              <div class="col-4">
+                <h3 class="fw-bold text-primary">24/7</h3>
+                <p class="small">Support Available</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-image text-center">
+              <i class="bi bi-people-fill display-1 text-primary"></i>
+              <div class="tech-stack mt-4">
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                  <span class="badge bg-primary fs-6">React</span>
+                  <span class="badge bg-success fs-6">Node.js</span>
+                  <span class="badge bg-warning fs-6">JavaScript</span>
+                  <span class="badge bg-info fs-6">Python</span>
+                  <span class="badge bg-danger fs-6">MongoDB</span>
+                  <span class="badge bg-secondary fs-6">AWS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto text-center mb-5">
+            <h2 class="display-5 fw-bold">Get In Touch</h2>
+            <p class="lead text-muted">
+              Ready to start your next project? Let's discuss how we can help
+              bring your ideas to life.
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="row g-4">
+              <div class="col-md-4 text-center">
+                <div class="contact-item">
+                  <i class="bi bi-envelope display-6 text-primary mb-3"></i>
+                  <h5>Email Us</h5>
+                  <p class="text-muted">hello@neymop.com</p>
+                </div>
+              </div>
+              <div class="col-md-4 text-center">
+                <div class="contact-item">
+                  <i class="bi bi-telephone display-6 text-primary mb-3"></i>
+                  <h5>Call Us</h5>
+                  <p class="text-muted">+1 (555) 123-4567</p>
+                </div>
+              </div>
+              <div class="col-md-4 text-center">
+                <div class="contact-item">
+                  <i class="bi bi-geo-alt display-6 text-primary mb-3"></i>
+                  <h5>Visit Us</h5>
+                  <p class="text-muted">123 Tech Street, Digital City</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form mt-5">
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="subject"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      rows="5"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary btn-lg">
+                      Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <h5 class="fw-bold mb-3">
+              <i class="bi bi-code-slash me-2"></i>Neymop
+            </h5>
+            <p class="text-white-50">
+              Creating powerful web solutions that drive real business results.
+              Your success is our mission.
+            </p>
+            <div class="social-links">
+              <a href="#" class="text-white me-3"
+                ><i class="bi bi-facebook fs-5"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="bi bi-twitter fs-5"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="bi bi-linkedin fs-5"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="bi bi-github fs-5"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">Services</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Web Development</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Mobile Apps</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >UI/UX Design</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Consulting</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">Company</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Our Team</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white-50 text-decoration-none">Blog</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <h6 class="fw-bold mb-3">Newsletter</h6>
+            <p class="text-white-50 small">
+              Subscribe to our newsletter for the latest updates and web
+              development tips.
+            </p>
+            <div class="input-group">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter your email"
+              />
+              <button class="btn btn-primary" type="button">Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="small text-white-50 mb-0">
+              &copy; 2025 Neymop. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-white-50 text-decoration-none small me-3"
+              >Privacy Policy</a
+            >
+            <a href="#" class="text-white-50 text-decoration-none small"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+  </body>
+</html>
